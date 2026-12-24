@@ -1,4 +1,4 @@
-## Richard Paul
+### Richard Paul
 
 Building apps &amp; automation.
 
